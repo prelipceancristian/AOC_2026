@@ -1,5 +1,5 @@
 
-from solutions.day1.part2 import main
+from solutions.day2.part2 import main
 
 
 if __name__ == "__main__":
