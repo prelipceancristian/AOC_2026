@@ -1,4 +1,4 @@
-from solutions.day4.part2 import main
+from solutions.day5.part2 import main
 
 
 if __name__ == "__main__":
